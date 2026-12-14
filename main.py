@@ -1,6 +1,8 @@
+"""make.fun entry: The Funniest One-Line Late Excuse sprint."""
+
 import os
 
-SENTENCE = "I had to walk all the way back inside to lock a front door that doesn't exist anymore."
+SENTENCE = "I had to walk all the way back inside to lock a front door that wasn't even there."
 
 def main():
     target_dir = "/output"
